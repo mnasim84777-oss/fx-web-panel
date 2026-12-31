@@ -1,0 +1,21 @@
+FX WEB PANEL — REMAINING BACKEND FILES
+
+Upload these files into the ROOT of your existing GitHub repository
+(fx-web-panel), alongside index.html and README.txt:
+
+1. app.py
+2. requirements.txt
+3. render.yaml
+4. .gitignore
+
+IMPORTANT:
+- These files add a small Flask web server and a health endpoint.
+- They do NOT run/connect the original protected Termux engine.
+- GitHub Pages hosts static HTML only; it cannot execute Python.
+- To run this backend, create a Render Web Service and deploy from
+  your GitHub repository. Render reads render.yaml automatically.
+
+SECURITY:
+Do NOT upload devices.json, account files, API keys, or the vault/
+folder to a public GitHub repository. The supplied devices.json contains
+device identifiers and IP addresses. Keep it private.
